@@ -1,0 +1,55 @@
+/* Common styls */
+
+:root {
+    --primary: #1586dd;
+    --secondary: #24cd15;
+}
+
+body {
+  background-color: #313131;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: var(--secondary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12;
+    font-weight: 200;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #497022;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    align-items: center;
+}
+
+.title {
+    font-size: 32;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+    color: var(--primary);
+    text-shadow: 2px 2px 5px #074676;
+}
+
+.search {
+    width: 20vw;
+    height: 50px;
+    background-color: #1b7cc639;
+    border: 2px solid #1586dd;
+    border-radius: 8px;
+}
+
+.submitBtn {
+    background-color: #1586dd;
+    border: 2px solid #1b7cc639;
+    border-radius: 8px;
+}
